@@ -36,7 +36,7 @@ public class Inspector {
                     HttpResponse.BodyHandlers.ofString());
             System.out.println("Código: " + r.statusCode() + " - " + significadoCodigo(r.statusCode()));
             System.out.println("Número de caracteres: " + r.body().length());
-            if(String.valueOf(r.statusCode()).startsWith("2")){
+            if(String.valueOf(r.statusCode()).startsWith("2")){ //la gguarda sólo si es correcta, código 2XX
                 guardarArchivo(r.body());
             }
         } catch (HttpTimeoutException e) {
