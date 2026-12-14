@@ -4,6 +4,7 @@ out/
 !**/src/test/**/out/
 .kotlin
 *.iml
+pagina.html
 .idea/
 ### Eclipse ###
 .apt_generated
